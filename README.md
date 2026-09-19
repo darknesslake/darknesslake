@@ -1,6 +1,6 @@
 <div align="center">
 
-# Denis P.
+# Denis / darknesslake
 
 ### AI Automation Engineer
 
