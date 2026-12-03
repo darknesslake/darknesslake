@@ -6,9 +6,8 @@ I’m based in Kazakhstan. My professional focus is **Automation & AI Integratio
 
 ## What I’m working on
 
-- **[Easyaller](https://github.com/darknesslake/Easyaller)** is an open-source Windows 11 tool for repeatable workstation setup. It applies reusable profiles, installs apps in order, and reports differences from the desired configuration.
-- **[AI Freight Desk](https://darknesslake.github.io/#ai-freight-desk)** is a request-to-quote MVP for freight teams. It tests a workflow for validating shipment details, applying pricing rules, and preparing a quote for operator review.
 - **[Night Port](https://darknesslake.github.io/#night-port)** is my Roblox fishing and exploration game. I’m building gameplay, boat controls, contract navigation, and mobile interactions.
+- **[AI Freight Desk](https://darknesslake.github.io/#ai-freight-desk)** is a request-to-quote MVP for freight teams. It tests a workflow for validating shipment details, applying pricing rules, and preparing a quote for operator review.
 
 ## What I’m learning
 
@@ -18,7 +17,10 @@ I’m based in Kazakhstan. My professional focus is **Automation & AI Integratio
 
 Python, JavaScript, SQL, PostgreSQL, Git, Docker, and Linux support this work across all three areas.
 
-## Earlier work
+## Other projects and earlier work
+
+**[Easyaller](https://github.com/darknesslake/Easyaller)** is an open-source Windows 11 tool for repeatable workstation setup. It applies reusable profiles, installs apps in order, and reports differences from the desired configuration.
 
 I built **[Sirekees](https://sirekees.com/)** for booking and AI-assisted customer messaging. My IT support background informs how I design workflows that operators can troubleshoot and recover.
+
 
